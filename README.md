@@ -30,4 +30,4 @@
 
 ## 📫 Contact Me
 - Email: nibhisha@gmail.com  
-- LinkedIn: (your link)
+- LinkedIn: https://www.linkedin.com/in/nibhisha-sk-b5a33a358/
